@@ -24,12 +24,36 @@ header nav ul {
     gap : 80px;
     margin-right : 50px;
     li {
-        font-size : 30px;
+        font-size : 25px;
 
     }
-    li:hover {
+    /* li:hover {
         color : yellow;
         transform: translateY(-5px);
         transition: 0.3s ease-in-out;
-    }
+    } */
+}
+
+header img {
+    width : 70px;
+    height : 70px;
+    display : flex;
+    margin-left : 30px;
+}
+
+.login-btn{
+    background-color : #FC8019;
+    color : white;
+    border : 1px solid white;
+    padding : 10px 20px;
+    border-radius : 5px;
+    font-size : 20px;
+    cursor : pointer;
+}
+
+.login-btn:hover{
+    background-color : white;
+    color : #FC8019;
+    border : 1px solid #FC8019;
+    transition : 0.3s ease-in-out;
 }
