@@ -1,6 +1,6 @@
-body {
+/* body {
     font-family : Verdana, Geneva, Tahoma, sans-serif;
-}
+} */
 header{
     padding : 30px;
     background-color :#FC8019;
@@ -34,6 +34,10 @@ header nav ul {
     } */
 }
 
+.round-border{
+    border-radius : 5px;
+}
+
 header img {
     width : 70px;
     height : 70px;
@@ -56,4 +60,132 @@ header img {
     color : #FC8019;
     border : 1px solid #FC8019;
     transition : 0.3s ease-in-out;
+}
+
+.container{
+    width:350px;
+}
+
+.food-card{
+    background:#fff;
+    border-radius:22px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+    transition:.35s;
+}
+
+/* .food-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 25px 45px rgba(0,0,0,.18);
+} */
+
+.image-box{
+    position:relative;
+    height:240px;
+    overflow:hidden;
+}
+
+.image-box img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.food-card:hover img{
+    transform:scale(1.02);
+}
+
+.offer{
+    position:absolute;
+    top:18px;
+    left:18px;
+    background:#ff4d4d;
+    color:#fff;
+    padding:8px 14px;
+    border-radius:30px;
+    font-size:.8rem;
+    font-weight:600;
+}
+
+.content{
+    padding:22px;
+}
+
+.title-rating{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.title-rating h2{
+    font-size:1.45rem;
+    color:#222;
+}
+
+.rating{
+    background:#24b04a;
+    color:#fff;
+    padding:6px 10px;
+    border-radius:25px;
+    font-size:.85rem;
+    display:flex;
+    gap:5px;
+    align-items:center;
+    font-weight:bold;
+}
+
+.ingredients{
+    margin:18px 0;
+    color:#666;
+    line-height:1.6;
+    font-size:.95rem;
+}
+
+.bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.old-price{
+    text-decoration:line-through;
+    color:#999;
+    font-size:.9rem;
+}
+
+.price h3{
+    margin-top:3px;
+    font-size:1.6rem;
+    color:#111;
+}
+
+button{
+    border:none;
+    background:#111;
+    color:#fff;
+    padding:14px 18px;
+    border-radius:14px;
+    cursor:pointer;
+    font-size:.95rem;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    transition:.3s;
+    font-weight:600;
+}
+
+button:hover{
+    background:#ff6b35;
+}
+
+button i{
+    font-size:.9rem;
+}
+
+
+.menu-container{
+    display : flex;
+    flex-wrap : wrap;
+    justify-content : space-evenly;
 }
